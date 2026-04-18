@@ -1,0 +1,231 @@
+%-------------------------
+% Ashish Gupta — CV
+% LaTeX Template (Overleaf compatible)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Ashish Gupta} \\ \vspace{4pt}
+    \small
+    \faEnvelope\ \href{mailto:haitomns@gmail.com}{haitomns@gmail.com} \quad
+    \faLinkedin\ \href{https://www.linkedin.com/in/haitomnsg}{linkedin.com/in/haitomnsg} \quad
+    \faGithub\ \href{https://github.com/haitomnsg}{github.com/haitomnsg} \quad
+    \faGlobe\ \href{https://haitomns.dev}{haitomns.dev}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Kathmandu University}{Dhulikhel, Kavre}
+      {Bachelor of Technology -- Artificial Intelligence \textnormal{(Expected Nov 2027)}}{Nov 2023 -- Present}
+
+    \resumeSubheading
+      {Shree Nrisingh Madhyamik Vidyalaya}{Birgunj, Parsa}
+      {Diploma in Computer Engineering \textnormal{-- GPA: 3.60}}{2019 -- 2023}
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Full Stack Engineer Intern}{Mar 2026 -- Present}
+      {EncodeX}{Remote}
+      \resumeItemListStart
+        \resumeItem{Working on AI-driven automation systems and full-stack web applications for international clients.}
+        \resumeItem{Contributing to Flutter-based mobile apps and Python/Django backend services.}
+        \resumeItem{Secured this position based on performance at an international hackathon.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Head of Development}{Sep 2022 -- Present}
+      {Haitomns Groups Private Limited}{Birgunj, Parsa}
+      \resumeItemListStart
+        \resumeItem{Led full-cycle development of desktop and web applications for over 10 clients using Java, JavaFX, MySQL, HTML, CSS, PHP, and JavaScript.}
+        \resumeItem{Built \textbf{RedSoil}, a desktop-based blood bank management system with inventory tracking, actively used by a local blood bank; reduced wastage by 30\% through automated expiry alerts.}
+        \resumeItem{Developed \textbf{RestHat}, a full-featured restaurant management web app with online ordering, stock/user management, dual-printer billing, and downloadable PDF receipts, deployed across multiple clients.}
+        \resumeItem{Developed \textbf{WadaConnect}, a digital governance platform enabling citizens to register, apply for official documents (certificates, recommendation letters), and track requests online, reducing manual workload for Wada offices and improving service accessibility.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH \& PUBLICATIONS-----------
+\section{Research \& Publications}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{TomatoBot: Edge-Optimized Autonomous Tomato Harvesting Robot} $|$ \emph{Published Researcher}}{Jan 2026}
+      \resumeItemListStart
+        \resumeItem{Published in the \textit{International Journal of Information Communication Technology and Digital Convergence (IJICTDC)} -- ISSN 2466-0094 / 2508-2620.}
+        \resumeItem{Integrated YOLOv8 for real-time tomato detection, U-Net semantic segmentation for path planning, and Deep Hough Transform for central line estimation on a Raspberry Pi-powered robot.}
+        \resumeItem{Implemented inverse kinematics for a 6-DOF robotic arm; co-authored with Rubina Dangol Maharjan under the supervision of Sandesh Thakuri \& Yagya Raj Pandeya, PhD.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{JeevI} -- Deep RL Quadruped Search \& Rescue Robot $|$ \emph{Python, NVIDIA Isaac Lab, PPO}}{2025}
+      \resumeItemListStart
+        \resumeItem{Designed a 3D-printable 12-DOF quadruped robot and trained a locomotion policy using Proximal Policy Optimization (PPO) within NVIDIA Isaac Lab.}
+        \resumeItem{Framed robot locomotion as a Markov Decision Process (MDP); achieved full convergence: flat terrain reward +256.27, rough terrain +191.83, obstacle terrain +184.05.}
+        \resumeItem{Simulation-first, low-cost research framework; physical hardware built with support of the KU Robotics Club.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{TomatoBot v2} -- Agricultural Harvesting Robot $|$ \emph{Java, YOLOv11, Raspberry Pi, FastAPI}}{Dec 2024}
+      \resumeItemListStart
+        \resumeItem{Engineered a 6-class tomato ripeness classification and harvesting robot using YOLOv11, achieving 88\% accuracy in real-world testing.}
+        \resumeItem{Programmed Raspberry Pi hardware control modules and designed a Java-based Android app supporting both manual and fully autonomous operation modes.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ArthaVidhi} -- Billing \& Business Management App $|$ \emph{Next.js, TypeScript, MySQL, Tailwind CSS}}{2025 -- 2026}
+      \resumeItemListStart
+        \resumeItem{Full-stack billing and business management web app for SMEs; features VAT-compliant invoicing, inventory tracking, expense logging, quotations, employee attendance, and PDF report generation.}
+        \resumeItem{Built with Next.js App Router, ShadCN UI, and MySQL; supports multi-tab dashboard workflow.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{DocLipi} -- Document Classifier \& OCR Solution $|$ \emph{Java, JavaFX, Python, FastAPI, MySQL}}{May 2025}
+      \resumeItemListStart
+        \resumeItem{Built a desktop application for banks to classify, OCR, group, and store customer documents using DenseNet121 and Google's Gemma 3 Vision LLM.}
+        \resumeItem{Designed and integrated a developer-accessible FastAPI service for classification, OCR, and smart document grouping, improving document intake efficiency by 60\%.}
+      \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Recyclo} -- AI-Powered Waste Management Platform $|$ \emph{Next.js, TypeScript, Firebase, Gemini API}}{2026}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack web application enabling users to classify waste using AI, discover reuse ideas, and participate in community-driven sustainability initiatives.}
+            \resumeItem{Implemented image-based waste classification and creative reuse suggestions using Gemini API integration.}
+            \resumeItem{Developed features for thrift exchange, dirty spot reporting with Google Maps, and gamified waste tracking with leaderboard system.}
+            \resumeItem{Designed a responsive, mobile-friendly platform encouraging eco-conscious behavior through user engagement and reward-based interactions.}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Phulbari} -- AI + IoT Plant Care Application $|$ \emph{Java, ESP32, ResNet-50, VGG-16, Firebase}}{May 2024}
+      \resumeItemListStart
+        \resumeItem{Developed a mobile app for Nepali flower/plant identification, care tips, and disease detection using ResNet-50 and VGG-16 models.}
+        \resumeItem{Built an IoT-powered smart watering prototype using ESP32 and soil moisture sensors with real-time data syncing to Firebase.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS \& CERTIFICATIONS-----------
+\section{Achievements \& Certifications}
+  \resumeSubHeadingListStart
+    \resumeItem{\textbf{Harvard Health Hackathon -- Top 20} (Apr 2026): Represented team \textit{DizzyBits} at the Harvard Health Systems Innovation Lab hackathon; built \textbf{DementiaBot}, an AI-powered dementia monitoring and companionship solution. Secured 2nd place in the Regional Selection round.}
+    \resumeItem{\textbf{ICT Award 2025 -- Rising Star Innovation, Semi-Finalist} (Dec 2025): Represented \textit{Phulbari} among the Top 13 finalists at Nepal's national ICT innovation award, evaluated by an industry jury of investors and mentors.}
+    \resumeItem{\textbf{Global IME AI/ML Hackathon 2025 -- Best Presentation Award}: Delivered the most impactful solution presentation among 20+ participating teams.}
+    \resumeItem{\textbf{JIFFY Hackathon 2024 -- 2nd Place}: Secured second place among multiple competing teams at a national-level hackathon organized by Udhyam, building an innovative solution within a 48-hour development cycle.}
+    \resumeItem{\textbf{CodeFest 2024 -- 2nd Place}: Awarded second place in Nepal's largest national hackathon organized by Code for Change, competing against 25+ teams.}
+    \resumeItem{\textbf{AAVISKAR 2023 -- 1st Runner-Up}: Built a fully functional vacuum cleaner robot within a 24-hour hardware hackathon and secured 1st Runner-Up among 30 teams.}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: C, C++, C\#, Java, JavaScript, TypeScript, PHP, Python, SQL, Dart} \\[2pt]
+     \textbf{Web \& Full-Stack}{: React, Next.js, Node.js, Express, Django, FastAPI, Vite, Tailwind CSS, HTML/CSS} \\[2pt]
+     \textbf{Mobile}{: Flutter, Android (Java)} \\[2pt]
+     \textbf{AI / ML}{: TensorFlow, PyTorch, YOLO (v8/v11), scikit-learn, OpenCV, DenseNet, ResNet, VGG, PPO (RL)} \\[2pt]
+     \textbf{Robotics \& Hardware}{: Raspberry Pi, Arduino, ESP32, ROS, NVIDIA Isaac Lab, Inverse Kinematics} \\[2pt]
+     \textbf{Databases}{: MySQL, MongoDB, Firebase} \\[2pt]
+     \textbf{Tools \& DevOps}{: Git, GitHub, Docker, Linux, Overleaf (\LaTeX)} \\[2pt]
+     \textbf{Languages}{: English (Professional), Nepali (Native), Hindi (Working)}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
